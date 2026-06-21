@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🍅 番茄钟</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="work">
+    <div class="container">
+        <h1>🍅 番茄钟</h1>
+
+        <div class="phase-tabs" id="phase-tabs">
+            <button class="phase-tab active" data-phase="WORK">专注工作</button>
+            <button class="phase-tab" data-phase="SHORT_BREAK">短休息</button>
+            <button class="phase-tab" data-phase="LONG_BREAK">长休息</button>
+        </div>
+
+        <div class="status" id="status">专注工作</div>
+
+        <div class="timer-container">
+            <svg class="progress-ring" width="300" height="300">
+                <circle class="progress-ring-bg" cx="150" cy="150" r="140" />
+                <circle class="progress-ring-fg" cx="150" cy="150" r="140"
+                        id="progress-circle"
+                        stroke-dasharray="879.6"
+                        stroke-dashoffset="0" />
+            </svg>
+            <div class="time-display" id="time-display">25:00</div>
+        </div>
+
+        <div class="controls">
+            <button id="start-btn" class="btn btn-primary">开始</button>
+            <button id="reset-btn" class="btn">重置</button>
+        </div>
+
+        <div class="counter">
+            <div class="counter-label">已完成番茄数</div>
+            <div class="counter-value" id="pomodoro-count">0</div>
+            <div class="counter-dots" id="counter-dots"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
